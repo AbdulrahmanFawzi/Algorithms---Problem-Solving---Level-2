@@ -71,6 +71,4 @@ int main(){
         cout << "The number found in order : " << postionNumber + 1 << endl;
     }
     
-    
-    
 }
